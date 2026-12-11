@@ -1,0 +1,14 @@
+{
+  "possession": {
+    "confirmation_seconds": 0.2,
+    "max_carry_seconds": 0.3,
+    "min_ball_confidence": 0.5,
+    "max_distance_ratio": 0.25,
+    "min_candidate_margin": 0.08,
+    "min_candidate_score": 0.25,
+    "min_confirmation_observations": 2
+  },
+  "max_interpolation_gap_seconds": 0.3,
+  "scene_cut_pixel_threshold": 0.25,
+  "scene_cut_histogram_threshold": 0.55
+}

@@ -1,0 +1,1047 @@
+{
+  "schema_version": 1,
+  "source_sha256": "d24818b3cbddeb51bd973ba51140baff5f3711b71a5785c5c2be0567911931fa",
+  "reviewer": "assistant visual review of each consecutive 15 Hz frame",
+  "purpose": "Focused dribble/overlap regression windows; not a dense annotation of all 12 complete clips.",
+  "windows": [
+    {
+      "clip": "development_055",
+      "start_frame": 3296,
+      "end_frame_inclusive": 3340,
+      "owner_description": "blue dribbler",
+      "samples": [
+        {
+          "source_frame_index": 3296,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 3300,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 3304,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 3308,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 3312,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 3316,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 3320,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 3324,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 3328,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 3332,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 3336,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 3340,
+          "state": "controlled"
+        }
+      ],
+      "review_status": "reviewed",
+      "identity_mapping": {
+        "cached60": [
+          66
+        ],
+        "fresh15": [
+          7
+        ]
+      },
+      "note": "Every sampled frame visually checked in raw-source crops. Candidate box mapping proposals were corrected: regression_085 must remain C118/F1; regression_535 C1095/F6 or F11; regression_745 C1581/F17. Other people inside an interpolated crop are not the controlling player."
+    },
+    {
+      "clip": "development_115",
+      "start_frame": 6952,
+      "end_frame_inclusive": 7012,
+      "owner_description": "blue 30",
+      "samples": [
+        {
+          "source_frame_index": 6952,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 6956,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 6960,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 6964,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 6968,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 6972,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 6976,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 6980,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 6984,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 6988,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 6992,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 6996,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 7000,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 7004,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 7008,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 7012,
+          "state": "controlled"
+        }
+      ],
+      "review_status": "reviewed",
+      "identity_mapping": {
+        "cached60": [
+          182
+        ],
+        "fresh15": [
+          2
+        ]
+      },
+      "note": "Every sampled frame visually checked in raw-source crops. Candidate box mapping proposals were corrected: regression_085 must remain C118/F1; regression_535 C1095/F6 or F11; regression_745 C1581/F17. Other people inside an interpolated crop are not the controlling player."
+    },
+    {
+      "clip": "development_205",
+      "start_frame": 12288,
+      "end_frame_inclusive": 12408,
+      "owner_description": "blue yellow shoes",
+      "samples": [
+        {
+          "source_frame_index": 12288,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 12292,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 12296,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 12300,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 12304,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 12308,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 12312,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 12316,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 12320,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 12324,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 12328,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 12332,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 12336,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 12340,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 12344,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 12348,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 12352,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 12356,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 12360,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 12364,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 12368,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 12372,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 12376,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 12380,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 12384,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 12388,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 12392,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 12396,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 12400,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 12404,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 12408,
+          "state": "controlled"
+        }
+      ],
+      "review_status": "reviewed",
+      "identity_mapping": {
+        "cached60": [
+          391
+        ],
+        "fresh15": [
+          1
+        ]
+      },
+      "note": "Every sampled frame visually checked in raw-source crops. Candidate box mapping proposals were corrected: regression_085 must remain C118/F1; regression_535 C1095/F6 or F11; regression_745 C1581/F17. Other people inside an interpolated crop are not the controlling player."
+    },
+    {
+      "clip": "development_295",
+      "start_frame": 17744,
+      "end_frame_inclusive": 17864,
+      "owner_description": "white guard",
+      "samples": [
+        {
+          "source_frame_index": 17744,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 17748,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 17752,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 17756,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 17760,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 17764,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 17768,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 17772,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 17776,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 17780,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 17784,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 17788,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 17792,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 17796,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 17800,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 17804,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 17808,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 17812,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 17816,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 17820,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 17824,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 17828,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 17832,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 17836,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 17840,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 17844,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 17848,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 17852,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 17856,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 17860,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 17864,
+          "state": "controlled"
+        }
+      ],
+      "review_status": "reviewed",
+      "identity_mapping": {
+        "cached60": [
+          591
+        ],
+        "fresh15": [
+          10
+        ]
+      },
+      "note": "Every sampled frame visually checked in raw-source crops. Candidate box mapping proposals were corrected: regression_085 must remain C118/F1; regression_535 C1095/F6 or F11; regression_745 C1581/F17. Other people inside an interpolated crop are not the controlling player."
+    },
+    {
+      "clip": "development_615",
+      "start_frame": 37104,
+      "end_frame_inclusive": 37224,
+      "owner_description": "white orange shoes",
+      "samples": [
+        {
+          "source_frame_index": 37104,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 37108,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 37112,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 37116,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 37120,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 37124,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 37128,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 37132,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 37136,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 37140,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 37144,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 37148,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 37152,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 37156,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 37160,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 37164,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 37168,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 37172,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 37176,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 37180,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 37184,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 37188,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 37192,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 37196,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 37200,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 37204,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 37208,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 37212,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 37216,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 37220,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 37224,
+          "state": "controlled"
+        }
+      ],
+      "review_status": "reviewed",
+      "identity_mapping": {
+        "cached60": [
+          1271
+        ],
+        "fresh15": [
+          11
+        ]
+      },
+      "note": "Every sampled frame visually checked in raw-source crops. Candidate box mapping proposals were corrected: regression_085 must remain C118/F1; regression_535 C1095/F6 or F11; regression_745 C1581/F17. Other people inside an interpolated crop are not the controlling player."
+    },
+    {
+      "clip": "development_882",
+      "start_frame": 52868,
+      "end_frame_inclusive": 52928,
+      "owner_description": "white 3",
+      "samples": [
+        {
+          "source_frame_index": 52868,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 52872,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 52876,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 52880,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 52884,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 52888,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 52892,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 52896,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 52900,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 52904,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 52908,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 52912,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 52916,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 52920,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 52924,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 52928,
+          "state": "controlled"
+        }
+      ],
+      "review_status": "reviewed",
+      "identity_mapping": {
+        "cached60": [
+          1818
+        ],
+        "fresh15": [
+          2
+        ]
+      },
+      "note": "Every sampled frame visually checked in raw-source crops. Candidate box mapping proposals were corrected: regression_085 must remain C118/F1; regression_535 C1095/F6 or F11; regression_745 C1581/F17. Other people inside an interpolated crop are not the controlling player."
+    },
+    {
+      "clip": "regression_085",
+      "start_frame": 5276,
+      "end_frame_inclusive": 5300,
+      "owner_description": "blue dribbler",
+      "samples": [
+        {
+          "source_frame_index": 5276,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 5280,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 5284,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 5288,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 5292,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 5296,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 5300,
+          "state": "controlled"
+        }
+      ],
+      "review_status": "reviewed",
+      "identity_mapping": {
+        "cached60": [
+          118
+        ],
+        "fresh15": [
+          1
+        ]
+      },
+      "note": "Every sampled frame visually checked in raw-source crops. Candidate box mapping proposals were corrected: regression_085 must remain C118/F1; regression_535 C1095/F6 or F11; regression_745 C1581/F17. Other people inside an interpolated crop are not the controlling player."
+    },
+    {
+      "clip": "regression_355",
+      "start_frame": 21340,
+      "end_frame_inclusive": 21364,
+      "owner_description": "blue left wing",
+      "samples": [
+        {
+          "source_frame_index": 21340,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 21344,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 21348,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 21352,
+          "state": "unassigned"
+        },
+        {
+          "source_frame_index": 21356,
+          "state": "unassigned"
+        },
+        {
+          "source_frame_index": 21360,
+          "state": "unassigned"
+        },
+        {
+          "source_frame_index": 21364,
+          "state": "unknown"
+        }
+      ],
+      "review_status": "reviewed",
+      "identity_mapping": {
+        "cached60": [
+          731
+        ],
+        "fresh15": [
+          4
+        ]
+      },
+      "note": "Every sampled frame visually checked in raw-source crops. Candidate box mapping proposals were corrected: regression_085 must remain C118/F1; regression_535 C1095/F6 or F11; regression_745 C1581/F17. Other people inside an interpolated crop are not the controlling player."
+    },
+    {
+      "clip": "regression_535",
+      "start_frame": 32068,
+      "end_frame_inclusive": 32188,
+      "owner_description": "white 4",
+      "samples": [
+        {
+          "source_frame_index": 32068,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 32072,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 32076,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 32080,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 32084,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 32088,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 32092,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 32096,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 32100,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 32104,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 32108,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 32112,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 32116,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 32120,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 32124,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 32128,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 32132,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 32136,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 32140,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 32144,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 32148,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 32152,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 32156,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 32160,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 32164,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 32168,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 32172,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 32176,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 32180,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 32184,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 32188,
+          "state": "controlled"
+        }
+      ],
+      "review_status": "reviewed",
+      "identity_mapping": {
+        "cached60": [
+          1095
+        ],
+        "fresh15": [
+          6,
+          11
+        ]
+      },
+      "note": "Every sampled frame visually checked in raw-source crops. Candidate box mapping proposals were corrected: regression_085 must remain C118/F1; regression_535 C1095/F6 or F11; regression_745 C1581/F17. Other people inside an interpolated crop are not the controlling player."
+    },
+    {
+      "clip": "regression_745",
+      "start_frame": 45076,
+      "end_frame_inclusive": 45196,
+      "owner_description": "blue guard",
+      "samples": [
+        {
+          "source_frame_index": 45076,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 45080,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 45084,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 45088,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 45092,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 45096,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 45100,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 45104,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 45108,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 45112,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 45116,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 45120,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 45124,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 45128,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 45132,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 45136,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 45140,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 45144,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 45148,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 45152,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 45156,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 45160,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 45164,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 45168,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 45172,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 45176,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 45180,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 45184,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 45188,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 45192,
+          "state": "controlled"
+        },
+        {
+          "source_frame_index": 45196,
+          "state": "controlled"
+        }
+      ],
+      "review_status": "reviewed",
+      "identity_mapping": {
+        "cached60": [
+          1581
+        ],
+        "fresh15": [
+          17
+        ]
+      },
+      "note": "Every sampled frame visually checked in raw-source crops. Candidate box mapping proposals were corrected: regression_085 must remain C118/F1; regression_535 C1095/F6 or F11; regression_745 C1581/F17. Other people inside an interpolated crop are not the controlling player."
+    }
+  ],
+  "limits": [
+    "14.985 Hz samples, including the cached60 comparison; intervening 60 Hz frames are not scored.",
+    "Window selection follows the raw-source review, with no threshold tuning after regression inspection.",
+    "Stable true-player identities manually linked across track fragments; absent observed tracks remain ownership errors, not removed samples.",
+    "Only these short reviewed intervals support a switch metric; no whole-video switch-rate claim."
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "purpose": "Pilot labels; no accuracy claims until independent review.",
+  "timing": "Constant frame rate; frame index / FPS; intervals exclude end_frame.",
+  "clips": [
+    {
+      "id": "clip_01",
+      "game_id": "tutorial_sources_unverified",
+      "split": "development",
+      "video": "..\\..\\input_videos\\video_1.mp4",
+      "video_sha256": "4b725473dfb15f27795d03683b6b35edd00472ffb86506799bd6c3d7f6415b13",
+      "trace": "traces/clip_01.analysis.jsonl",
+      "trace_sha256": "495813574de669be153a2630fd2a87bc5a664d1185852a5bdba80351b739d426",
+      "annotation": "annotations/clip_01.json",
+      "fps": 30.0,
+      "frame_count": 117,
+      "summary": "traces/clip_01.summary.json",
+      "summary_sha256": "34e43898eaa72a6773d77d1807b0b99065d21655c7e4ebba6110c7af6e354dd9"
+    },
+    {
+      "id": "clip_02",
+      "game_id": "tutorial_sources_unverified",
+      "split": "development",
+      "video": "..\\..\\input_videos\\video_2.mp4",
+      "video_sha256": "dbfc6d7ccc143c33666203679188fad98b27d605f71a38172c7e3ef49136c3d3",
+      "trace": "traces/clip_02.analysis.jsonl",
+      "trace_sha256": "340550d5b55911acad5bfd4fa2de73620ec63624570e1bab48e2868b9cd92cbf",
+      "annotation": "annotations/clip_02.json",
+      "fps": 30.0,
+      "frame_count": 120,
+      "summary": "traces/clip_02.summary.json",
+      "summary_sha256": "bdd513b4ad04fc12e11a012ab373d22cf55010ee36cc66cd7b45a998199d1576"
+    },
+    {
+      "id": "clip_03",
+      "game_id": "tutorial_sources_unverified",
+      "split": "development",
+      "video": "..\\..\\input_videos\\video_3.mp4",
+      "video_sha256": "c2c55952afe76fa3e633752597f14b7a6659a67608abd6a27741e39ac62a3a73",
+      "trace": "traces/clip_03.analysis.jsonl",
+      "trace_sha256": "b37b239ef932a3f5a4246fa7def831c42c0121fbb40a50386f85c073223125e8",
+      "annotation": "annotations/clip_03.json",
+      "fps": 30.0,
+      "frame_count": 243,
+      "summary": "traces/clip_03.summary.json",
+      "summary_sha256": "ff9766c79715a6f9ef2bab3b59f846a68f8967d8e39ede2f1a5d6cc8abff94fa"
+    }
+  ]
+}

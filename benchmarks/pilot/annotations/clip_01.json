@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "clip_id": "clip_01",
+  "video_sha256": "4b725473dfb15f27795d03683b6b35edd00472ffb86506799bd6c3d7f6415b13",
+  "trace_sha256": "495813574de669be153a2630fd2a87bc5a664d1185852a5bdba80351b739d426",
+  "status": "draft",
+  "annotator": "",
+  "players": [],
+  "track_mapping": [],
+  "possession": [],
+  "passes": [],
+  "events_reviewed": false
+}

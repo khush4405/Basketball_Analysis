@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Basketball benchmark review</title>
+<style>
+:root{color-scheme:dark;font:15px/1.5 system-ui,sans-serif;background:#101720;color:#e7edf5}
+*{box-sizing:border-box}body{max-width:1450px;margin:auto;padding:24px}h1{margin:0;font-size:28px}h2{font-size:18px;margin:0 0 12px}p{color:#b6c2d2;margin:8px 0 16px}.top,.row,.controls{display:flex;gap:12px;align-items:center;flex-wrap:wrap}.top{justify-content:space-between;margin-bottom:18px}.pill{background:#283c55;padding:5px 12px;border-radius:20px}.grid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(330px,1fr);gap:20px}.panel,fieldset{background:#192330;border:1px solid #344255;border-radius:10px;padding:16px;margin:0 0 16px;min-width:0}legend{padding:0 6px;font-weight:650}label{display:flex;flex-direction:column;gap:4px;margin-bottom:10px;font-size:13px;color:#c5d0df}label.check{flex-direction:row;align-items:center;margin:0}input,select,button{font:inherit;color:inherit;border:1px solid #52647c;background:#101923;border-radius:5px;padding:7px 10px}input[type=number]{width:110px}input[type=checkbox]{accent-color:#67b6ff}button{cursor:pointer;background:#26374c}button:hover{background:#36506c}button.primary{background:#226493;border-color:#5bafd9}button:disabled{opacity:.5;cursor:wait}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #78c3ff;outline-offset:2px}canvas{width:100%;height:auto;background:#05080c;border-radius:6px;display:block}input[type=range]{width:100%;padding:0;margin:16px 0}.controls{justify-content:space-between}.forms{display:grid;grid-template-columns:1fr 1fr;gap:10px}.wide{grid-column:1/-1}table{width:100%;border-collapse:collapse;font-size:13px}td,th{border-bottom:1px solid #344255;padding:7px;text-align:left;overflow-wrap:anywhere}td:last-child{width:60px}.hint{font-size:13px;color:#adbdcf}#message{position:sticky;bottom:10px;background:#233c50;border:1px solid #6288a5;padding:12px;border-radius:8px;white-space:pre-wrap;min-height:46px}#message.error{background:#522c32;border-color:#d8868d}.muted{color:#a6b6c8}small{font-size:12px}details{margin-bottom:16px}summary{cursor:pointer;color:#8ecfff}.list{overflow-x:auto;max-height:230px;overflow-y:auto}#save-status{font-weight:600}@media(max-width:1000px){.grid{grid-template-columns:1fr}body{padding:14px}}
+</style>
+</head>
+<body>
+<div class="top"><div><h1>Basketball benchmark review</h1><p>Label what the footage shows. Model possession predictions stay hidden.</p></div><span id="save-status" class="pill">Loading clips…</span></div>
+<div class="row"><label>Clip<select id="clip-select" aria-label="Clip"></select></label><span id="clip-info" class="hint"></span></div>
+<details><summary>Review guide</summary><p>First watch the original frames and create stable player names such as A1 and A2. Label possession intervals and passes using those names. Then show tracking boxes and map each tracking ID to the matching player. Split a mapping if an ID changes person. An interval includes its start and excludes its end; use frame count as the final end. Mark uncertainty honestly. “Reviewed” requires a named annotator and every frame labelled. Check passes reviewed only after inspecting the entire clip, including clips with zero passes. These tutorial clips are for development; independent games are still needed for final testing.</p></details>
+<div class="grid">
+<main>
+<section class="panel"><h2>Original footage</h2><canvas id="frame" width="1280" height="720" role="img" aria-label="Original basketball frame"></canvas>
+<input id="seek" type="range" min="0" max="0" value="0" aria-label="Seek frame">
+<div class="controls"><div class="row"><button id="back-ten" title="Back ten frames">−10</button><button id="back" title="Previous frame">←</button><button id="play">Play slowly</button><button id="next" title="Next frame">→</button><button id="next-ten" title="Forward ten frames">+10</button></div><label class="row">Frame<input id="frame-index" type="number" min="0" value="0"></label><span id="time" class="hint"></span></div>
+<label class="check"><input id="boxes" type="checkbox">Show tracking IDs for identity mapping</label><p class="hint">Arrow keys: one frame. Shift + arrow: ten frames. Space: slow playback. Tracking IDs are model outputs; check identities visually.</p></section>
+<fieldset><legend>1 · Name the players</legend><div class="forms"><label>Stable player ID<input id="player-id" placeholder="A1"></label><label>Team ID<input id="player-team" placeholder="A"></label><label class="wide">Visual description<input id="player-description" placeholder="White jersey, left side"></label></div><button id="add-player">Add player</button><div id="players-list" class="list"></div></fieldset>
+<fieldset><legend>4 · Map tracking IDs after labelling</legend><div class="forms"><label>Tracking ID<input id="track-id" type="number" min="0" value="1"></label><label>Stable player<select id="map-player"></select></label><label>Start frame (included)<input id="map-start" type="number" min="0" value="0"></label><label>End frame (excluded)<input id="map-end" type="number" min="1"></label></div><button id="add-mapping">Add mapping</button><div id="mapping-list" class="list"></div></fieldset>
+</main>
+<aside>
+<fieldset><legend>2 · Label possession</legend><div class="forms"><label>Start frame (included)<input id="pos-start" type="number" min="0" value="0"></label><label>End frame (excluded)<input id="pos-end" type="number" min="1"></label><button id="start-here">Start at current frame</button><button id="end-here">End after current frame</button><label>State<select id="pos-state"><option value="controlled">Controlled by player</option value="unknown">Unknown / ambiguous</option><option value="no_owner">No player controls ball</option><option value="airborne">Airborne, no owner</option></select></label><label>Owner<select id="pos-owner"></select></label><label class="wide">Ball visibility<select id="visibility"><option value="visible">Visible</option><option value="occluded">Occluded / out of view</option><option value="uncertain">Uncertain</option></select></label></div><button id="add-possession">Add interval</button><p id="coverage" class="hint"></p><div id="possession-list" class="list"></div></fieldset>
+<fieldset><legend>3 · Mark completed passes</legend><p class="hint">Use the frame where the receiver first controls the ball. Each event needs two stable player names on the same team.</p><div class="forms"><label>Sender<select id="pass-sender"></select></label><label>Receiver<select id="pass-receiver"></select></label></div><button id="add-pass">Add pass at current frame</button><div id="passes-list" class="list"></div><label class="check"><input id="events-reviewed" type="checkbox">I reviewed the entire clip for passes</label></fieldset>
+<section class="panel"><h2>Save review</h2><label>Annotator and provenance<input id="annotator" placeholder="Name; human review or agent draft"></label><p class="hint">Drafts are excluded from normal scoring. Saving keeps the previous version as a backup. Changing labels requires a fresh review.</p><div class="row"><button id="save-draft">Save draft</button><button id="save-reviewed" class="primary">Mark reviewed &amp; save</button></div></section>
+</aside>
+</div>
+<div id="message" role="status" aria-live="polite">Preparing review…</div>
+<script>
+'use strict';
+const $ = id => document.getElementById(id);
+let bundle = null, frameIndex = 0, revision = '', dirty = false, playing = false, timer = null, image = null, requestNumber = 0;
+function message(text, error=false){$('message').textContent=text;$('message').classList.toggle('error',error);}
+async function api(url, options={}){const response=await fetch(url,options);const data=await response.json();if(!response.ok)throw new Error(data.error||response.statusText);return data;}
+function changed(){dirty=true;bundle.annotation.status='draft';$('save-status').textContent='Unsaved draft';}
+function number(id){const value=Number($(id).value);if(!Number.isInteger(value)||$(id).value==='')throw new Error('Enter a whole frame or tracking ID.');return value;}
+function bounds(startId,endId){const start=number(startId),end=number(endId);if(start<0||end<=start||end>bundle.clip.frame_count)throw new Error('Use 0 ≤ start < end ≤ frame count. The end is excluded.');return {start_frame:start,end_frame:end};}
+function table(target, rows, text){const container=$(target);container.replaceChildren();const table=document.createElement('table');rows.forEach((row,index)=>{const tr=document.createElement('tr');const td=document.createElement('td');td.textContent=text(row);tr.append(td);const action=document.createElement('td');const remove=document.createElement('button');remove.textContent='Remove';remove.setAttribute('aria-label',`Remove ${text(row)}`);remove.onclick=()=>{rows.splice(index,1);changed();render();};action.append(remove);tr.append(action);table.append(tr);});container.append(table);}
+function render(){
+ const annotation=bundle.annotation;
+ ['map-player','pos-owner','pass-sender','pass-receiver'].forEach(id=>{const select=$(id),previous=select.value;select.replaceChildren();annotation.players.forEach(player=>{const option=document.createElement('option');option.value=player.id;option.textContent=`${player.id} · ${player.team}`;select.append(option);});if([...select.options].some(o=>o.value===previous))select.value=previous;});
+ table('players-list',annotation.players,p=>`${p.id} · team ${p.team} · ${p.description||''}`);
+ table('mapping-list',annotation.track_mapping,m=>`Track ${m.track_id} → ${m.player_id} · [${m.start_frame}, ${m.end_frame})`);
+ table('possession-list',annotation.possession,p=>`[${p.start_frame}, ${p.end_frame}) · ${p.owner||p.state} · ${p.visibility}`);
+ table('passes-list',annotation.passes,p=>`Frame ${p.frame_index} · ${p.sender} → ${p.receiver}`);
+ const covered=new Set();annotation.possession.forEach(p=>{for(let i=p.start_frame;i<p.end_frame;i++)covered.add(i);});
+ $('coverage').textContent=`${covered.size} / ${bundle.clip.frame_count} frames labelled. Overlaps are rejected on save.`;
+ $('pos-owner').disabled=$('pos-state').value!=='controlled';
+ draw();
+}
+function draw(){if(!image)return;const canvas=$('frame'),ctx=canvas.getContext('2d');canvas.width=image.width;canvas.height=image.height;ctx.drawImage(image,0,0);if($('boxes').checked){ctx.lineWidth=2;ctx.font='bold 18px system-ui';for(const player of bundle.players_by_frame[frameIndex]){const [x1,y1,x2,y2]=player.bbox;ctx.strokeStyle='#71d7ff';ctx.strokeRect(x1,y1,x2-x1,y2-y1);ctx.fillStyle='#051b29';ctx.fillRect(x1,y1-23,100,23);ctx.fillStyle='#b9ecff';ctx.fillText(`ID ${player.track_id}`,x1+4,y1-5);}}}
+async function showFrame(index){
+ if(!Number.isInteger(index))throw new Error('Choose a whole frame number.');
+ frameIndex=Math.max(0,Math.min(bundle.clip.frame_count-1,index));$('seek').value=frameIndex;$('frame-index').value=frameIndex;$('time').textContent=`${(frameIndex/bundle.clip.fps).toFixed(3)} s / ${(bundle.clip.frame_count/bundle.clip.fps).toFixed(2)} s`;
+ const request=++requestNumber;const response=await fetch(`/api/frame?id=${encodeURIComponent(bundle.clip.id)}&index=${frameIndex}`);if(!response.ok){const error=await response.json();throw new Error(error.error);}
+ const bitmap=await createImageBitmap(await response.blob());if(request!==requestNumber){bitmap.close();return;}if(image)image.close();image=bitmap;draw();
+}
+function stop(){playing=false;clearTimeout(timer);$('play').textContent='Play slowly';}
+async function tick(){if(!playing)return;try{await showFrame(frameIndex+1);if(frameIndex>=bundle.clip.frame_count-1){stop();return;}timer=setTimeout(tick,200);}catch(error){stop();message(error.message,true);}}
+function action(id, callback){$(id).onclick=async()=>{try{await callback();}catch(error){message(error.message,true);}};}
+async function loadClip(identity){stop();bundle=await api(`/api/clip?id=${encodeURIComponent(identity)}`);revision=bundle.revision;dirty=false;frameIndex=0;$('seek').max=bundle.clip.frame_count-1;$('frame-index').max=bundle.clip.frame_count-1;for(const id of ['map-end','pos-end'])$(id).value=bundle.clip.frame_count;$('annotator').value=bundle.annotation.annotator;$('events-reviewed').checked=bundle.annotation.events_reviewed;$('save-status').textContent=bundle.annotation.status==='reviewed'?'Reviewed':'Draft · not scored';$('clip-info').textContent=`${bundle.clip.game_id} · ${bundle.clip.split} · ${bundle.clip.frame_count} frames · ${bundle.clip.fps} FPS`;render();await showFrame(0);message('Review original footage, then add labels. Nothing is saved until you choose Save.');}
+async function save(status){
+ $('save-draft').disabled=$('save-reviewed').disabled=true;
+ try{bundle.annotation.annotator=$('annotator').value;bundle.annotation.events_reviewed=$('events-reviewed').checked;bundle.annotation.status=status;const result=await api(`/api/annotation?id=${encodeURIComponent(bundle.clip.id)}`,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({revision,annotation:bundle.annotation})});revision=result.revision;dirty=false;$('save-status').textContent=status==='reviewed'?'Reviewed':'Draft · not scored';message(`Saved ${status} labels. Previous saved version retained as a backup.`);}
+ finally{$('save-draft').disabled=$('save-reviewed').disabled=false;}
+}
+action('add-player',()=>{const id=$('player-id').value.trim(),team=$('player-team').value.trim();if(!id||!team||id.startsWith('__'))throw new Error('Enter a stable player ID and team; IDs cannot start with __.');if(bundle.annotation.players.some(p=>p.id===id))throw new Error('Player ID already exists.');bundle.annotation.players.push({id,team,description:$('player-description').value.trim()});changed();render();message(`Added player ${id}.`);});
+action('add-mapping',()=>{const interval=bounds('map-start','map-end');if(!$('map-player').value)throw new Error('Create a stable player first.');bundle.annotation.track_mapping.push({...interval,track_id:number('track-id'),player_id:$('map-player').value});changed();render();message('Mapping added. Save validates track presence and interval conflicts.');});
+action('add-possession',()=>{const interval=bounds('pos-start','pos-end'),state=$('pos-state').value;if(state==='controlled'&&!$('pos-owner').value)throw new Error('Create a stable player first, or choose an uncertainty state.');bundle.annotation.possession.push({...interval,state,owner:state==='controlled'?$('pos-owner').value:null,visibility:$('visibility').value});bundle.annotation.possession.sort((a,b)=>a.start_frame-b.start_frame);changed();render();message('Possession interval added. Save validates gaps, boundaries, and overlaps.');});
+action('add-pass',()=>{const sender=$('pass-sender').value,receiver=$('pass-receiver').value;if(!sender||!receiver||sender===receiver)throw new Error('Choose two distinct teammates.');bundle.annotation.passes.push({frame_index:frameIndex,sender,receiver});changed();render();message(`Pass added at frame ${frameIndex}.`);});
+action('save-draft',()=>save('draft'));action('save-reviewed',()=>save('reviewed'));
+action('start-here',()=>{$('pos-start').value=frameIndex;});action('end-here',()=>{$('pos-end').value=frameIndex+1;});
+for(const [id,step] of [['back-ten',-10],['back',-1],['next',1],['next-ten',10]])action(id,()=>{stop();return showFrame(frameIndex+step);});
+action('play',()=>{if(playing)stop();else{playing=true;$('play').textContent='Pause';if(frameIndex===bundle.clip.frame_count-1)frameIndex=-1;return tick();}});
+$('seek').oninput=()=>{stop();showFrame(Number($('seek').value)).catch(error=>message(error.message,true));};
+$('frame-index').onchange=()=>{stop();showFrame(Number($('frame-index').value)).catch(error=>message(error.message,true));};
+$('boxes').onchange=draw;$('pos-state').onchange=()=>{$('pos-owner').disabled=$('pos-state').value!=='controlled';};
+$('annotator').oninput=changed;$('events-reviewed').onchange=changed;
+$('clip-select').onchange=async()=>{if(dirty&&!confirm('Discard unsaved labels and open another clip?')){$('clip-select').value=bundle.clip.id;return;}try{await loadClip($('clip-select').value);}catch(error){message(error.message,true);}};
+window.addEventListener('beforeunload',event=>{if(dirty){event.preventDefault();event.returnValue='';}});
+document.addEventListener('keydown',event=>{if(!bundle||['INPUT','SELECT','TEXTAREA','BUTTON'].includes(event.target.tagName))return;if(event.key==='ArrowRight'||event.key==='ArrowLeft'){event.preventDefault();stop();showFrame(frameIndex+(event.key==='ArrowRight'?1:-1)*(event.shiftKey?10:1)).catch(error=>message(error.message,true));}else if(event.code==='Space'){event.preventDefault();$('play').click();}});
+async function init(){const data=await api('/api/manifest');for(const clip of data.clips){const option=document.createElement('option');option.value=clip.id;option.textContent=`${clip.id} · ${clip.game_id}`;$('clip-select').append(option);}await loadClip(data.clips[0].id);}
+init().catch(error=>message(error.message,true));
+</script>
+</body>
+</html>

@@ -1,0 +1,240 @@
+{
+  "schema_version": 1,
+  "source_sha256": "d24818b3cbddeb51bd973ba51140baff5f3711b71a5785c5c2be0567911931fa",
+  "source_video": "C:\\Users\\Admin\\Downloads\\Video\\vidssave.com WARRIORS at TIMBERWOLVES _ FULL GAME HIGHLIGHTS _ October 28, 2026 720P.mp4",
+  "source_fps": 59.94005994005994,
+  "frozen_before_tuning": true,
+  "sampling_stride": 4,
+  "clips": [
+    {
+      "id": "development_015",
+      "split": "development",
+      "start_frame": 900,
+      "source_frames": 600,
+      "start_seconds": 15.015,
+      "review_frames": [
+        900,
+        960,
+        1020,
+        1080,
+        1140,
+        1200,
+        1260,
+        1320,
+        1380,
+        1440
+      ]
+    },
+    {
+      "id": "development_055",
+      "split": "development",
+      "start_frame": 3296,
+      "source_frames": 600,
+      "start_seconds": 54.98826666666667,
+      "review_frames": [
+        3296,
+        3356,
+        3416,
+        3476,
+        3536,
+        3596,
+        3656,
+        3716,
+        3776,
+        3836
+      ]
+    },
+    {
+      "id": "development_115",
+      "split": "development",
+      "start_frame": 6892,
+      "source_frames": 600,
+      "start_seconds": 114.98153333333333,
+      "review_frames": [
+        6892,
+        6952,
+        7012,
+        7072,
+        7132,
+        7192,
+        7252,
+        7312,
+        7372,
+        7432
+      ]
+    },
+    {
+      "id": "development_205",
+      "split": "development",
+      "start_frame": 12288,
+      "source_frames": 600,
+      "start_seconds": 205.00480000000002,
+      "review_frames": [
+        12288,
+        12348,
+        12408,
+        12468,
+        12528,
+        12588,
+        12648,
+        12708,
+        12768,
+        12828
+      ]
+    },
+    {
+      "id": "development_295",
+      "split": "development",
+      "start_frame": 17684,
+      "source_frames": 600,
+      "start_seconds": 295.0280666666667,
+      "review_frames": [
+        17684,
+        17744,
+        17804,
+        17864,
+        17924,
+        17984,
+        18044,
+        18104,
+        18164,
+        18224
+      ]
+    },
+    {
+      "id": "development_445",
+      "split": "development",
+      "start_frame": 26672,
+      "source_frames": 600,
+      "start_seconds": 444.97786666666667,
+      "review_frames": [
+        26672,
+        26732,
+        26792,
+        26852,
+        26912,
+        26972,
+        27032,
+        27092,
+        27152,
+        27212
+      ]
+    },
+    {
+      "id": "development_615",
+      "split": "development",
+      "start_frame": 36864,
+      "source_frames": 600,
+      "start_seconds": 615.0144,
+      "review_frames": [
+        36864,
+        36924,
+        36984,
+        37044,
+        37104,
+        37164,
+        37224,
+        37284,
+        37344,
+        37404
+      ]
+    },
+    {
+      "id": "development_882",
+      "split": "development",
+      "start_frame": 52868,
+      "source_frames": 600,
+      "start_seconds": 882.0144666666666,
+      "review_frames": [
+        52868,
+        52928,
+        52988,
+        53048,
+        53108,
+        53168,
+        53228,
+        53288,
+        53348,
+        53408
+      ]
+    },
+    {
+      "id": "regression_085",
+      "split": "regression",
+      "start_frame": 5096,
+      "source_frames": 600,
+      "start_seconds": 85.01826666666666,
+      "review_frames": [
+        5096,
+        5156,
+        5216,
+        5276,
+        5336,
+        5396,
+        5456,
+        5516,
+        5576,
+        5636
+      ]
+    },
+    {
+      "id": "regression_355",
+      "split": "regression",
+      "start_frame": 21280,
+      "source_frames": 600,
+      "start_seconds": 355.02133333333336,
+      "review_frames": [
+        21280,
+        21340,
+        21400,
+        21460,
+        21520,
+        21580,
+        21640,
+        21700,
+        21760,
+        21820
+      ]
+    },
+    {
+      "id": "regression_535",
+      "split": "regression",
+      "start_frame": 32068,
+      "source_frames": 600,
+      "start_seconds": 535.0011333333333,
+      "review_frames": [
+        32068,
+        32128,
+        32188,
+        32248,
+        32308,
+        32368,
+        32428,
+        32488,
+        32548,
+        32608
+      ]
+    },
+    {
+      "id": "regression_745",
+      "split": "regression",
+      "start_frame": 44656,
+      "source_frames": 600,
+      "start_seconds": 745.0109333333334,
+      "review_frames": [
+        44656,
+        44716,
+        44776,
+        44836,
+        44896,
+        44956,
+        45016,
+        45076,
+        45136,
+        45196
+      ]
+    }
+  ],
+  "known_failure_frame": 53148,
+  "annotation_policy": "Source footage review; ambiguous ownership and ball visibility remain unknown. Development/regression only, not held-out research evaluation."
+}

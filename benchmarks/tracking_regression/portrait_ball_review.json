@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "source_sha256": "309229d0c7c804d646e8994ab3a3e0f9f378dca289488da6d3b1af876c8d70de",
+  "role": "development_failure_regression",
+  "annotator": "assistant visual review of source crops",
+  "independent_human_review": false,
+  "selection": "Five deliberately selected frames around a discovered head-lock failure; not representative or held out.",
+  "coordinate_system": "original 608x1080 source pixels",
+  "matching": "ball center within 22 pixels of reviewed center; head error when predicted center lies inside reviewed head box",
+  "frames": [
+    {"frame_index": 120, "ball_center": [380, 508], "head_box": [273, 428, 306, 480]},
+    {"frame_index": 125, "ball_center": [372, 525], "head_box": [296, 419, 329, 472]},
+    {"frame_index": 126, "ball_center": [368, 539], "head_box": [300, 420, 332, 470]},
+    {"frame_index": 130, "ball_center": [369, 655], "head_box": [307, 439, 341, 483]},
+    {"frame_index": 140, "ball_center": [369, 524], "head_box": [253, 443, 285, 487]}
+  ],
+  "excluded": [{"frame_index": 135, "reason": "Ball partly obscured; exact center not independently clear in source crop."}],
+  "limits": "Coarse center annotations for a targeted regression only; no dense tracking identities or player precision/recall labels. Must not be used to claim general accuracy."
+}

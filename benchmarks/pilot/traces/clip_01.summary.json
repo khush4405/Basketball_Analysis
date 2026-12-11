@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "source_video": "D:\\Projects\\Mini Project\\input_videos\\video_1.mp4",
+  "fps": 30.0,
+  "frame_count": 117,
+  "duration_seconds": 3.9,
+  "selected_method": "enhanced",
+  "scene_start_frames": [
+    0
+  ],
+  "possession_config": {
+    "confirmation_seconds": 0.2,
+    "max_carry_seconds": 0.3,
+    "min_ball_confidence": 0.5,
+    "max_distance_ratio": 0.25,
+    "min_candidate_margin": 0.08,
+    "min_candidate_score": 0.25,
+    "min_confirmation_observations": 2
+  },
+  "processing_settings": {
+    "possession": {
+      "confirmation_seconds": 0.2,
+      "max_carry_seconds": 0.3,
+      "min_ball_confidence": 0.5,
+      "max_distance_ratio": 0.25,
+      "min_candidate_margin": 0.08,
+      "min_candidate_score": 0.25,
+      "min_confirmation_observations": 2
+    },
+    "max_interpolation_gap_seconds": 0.3,
+    "scene_cut_pixel_threshold": 0.25,
+    "scene_cut_histogram_threshold": 0.55
+  },
+  "raw_ball_detections": 43,
+  "filtered_ball_detections": 26,
+  "interpolated_display_frames": 52,
+  "methods": {
+    "baseline": {
+      "assigned_frames": 45,
+      "unknown_or_unassigned_frames": 72,
+      "prediction_coverage": 0.38461538461538464,
+      "direct_owner_switches": 0,
+      "states": {
+        "unknown": 72,
+        "controlled": 45
+      }
+    },
+    "temporal": {
+      "assigned_frames": 53,
+      "unknown_or_unassigned_frames": 64,
+      "prediction_coverage": 0.452991452991453,
+      "direct_owner_switches": 0,
+      "states": {
+        "unknown": 64,
+        "controlled": 45,
+        "coasting": 8
+      }
+    },
+    "enhanced": {
+      "assigned_frames": 21,
+      "unknown_or_unassigned_frames": 96,
+      "prediction_coverage": 0.1794871794871795,
+      "direct_owner_switches": 0,
+      "states": {
+        "unassigned": 6,
+        "unknown": 90,
+        "controlled": 9,
+        "coasting": 12
+      }
+    }
+  },
+  "evaluation_status": "unlabelled; coverage and switch counts are not accuracy",
+  "confidence_semantics": "detector confidence retained; possession scores are uncalibrated heuristics",
+  "event_status": "tutorial pass/interception rules retained; event validation is a later step"
+}

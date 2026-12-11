@@ -1,0 +1,1859 @@
+{
+  "schema_version": 1,
+  "source_sha256": "d24818b3cbddeb51bd973ba51140baff5f3711b71a5785c5c2be0567911931fa",
+  "reviewer": "assistant visual inspection of raw-source frames",
+  "status": "pilot_sparse_review",
+  "coordinate_space": "original 1280x720 source pixels",
+  "ball_center_tolerance_pixels": 22,
+  "labels": [
+    {
+      "clip": "development_015",
+      "split": "development",
+      "source_frame_index": 900,
+      "possession_state": "unknown",
+      "owner_anchor": null,
+      "owner_description": null,
+      "ball_center": null,
+      "ball_visibility": "absent",
+      "excluded_scene": true,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "development_015",
+      "split": "development",
+      "source_frame_index": 960,
+      "possession_state": "unknown",
+      "owner_anchor": null,
+      "owner_description": null,
+      "ball_center": null,
+      "ball_visibility": "absent",
+      "excluded_scene": true,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "development_015",
+      "split": "development",
+      "source_frame_index": 1020,
+      "possession_state": "unknown",
+      "owner_anchor": null,
+      "owner_description": null,
+      "ball_center": null,
+      "ball_visibility": "absent",
+      "excluded_scene": true,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "development_015",
+      "split": "development",
+      "source_frame_index": 1080,
+      "possession_state": "unknown",
+      "owner_anchor": null,
+      "owner_description": null,
+      "ball_center": null,
+      "ball_visibility": "absent",
+      "excluded_scene": true,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "development_015",
+      "split": "development",
+      "source_frame_index": 1140,
+      "possession_state": "unknown",
+      "owner_anchor": null,
+      "owner_description": null,
+      "ball_center": null,
+      "ball_visibility": "absent",
+      "excluded_scene": true,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "development_015",
+      "split": "development",
+      "source_frame_index": 1200,
+      "possession_state": "unknown",
+      "owner_anchor": null,
+      "owner_description": null,
+      "ball_center": null,
+      "ball_visibility": "absent",
+      "excluded_scene": true,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "development_015",
+      "split": "development",
+      "source_frame_index": 1260,
+      "possession_state": "unknown",
+      "owner_anchor": null,
+      "owner_description": null,
+      "ball_center": null,
+      "ball_visibility": "absent",
+      "excluded_scene": true,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "development_015",
+      "split": "development",
+      "source_frame_index": 1320,
+      "possession_state": "unknown",
+      "owner_anchor": null,
+      "owner_description": null,
+      "ball_center": null,
+      "ball_visibility": "absent",
+      "excluded_scene": true,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "development_015",
+      "split": "development",
+      "source_frame_index": 1380,
+      "possession_state": "unknown",
+      "owner_anchor": null,
+      "owner_description": null,
+      "ball_center": null,
+      "ball_visibility": "absent",
+      "excluded_scene": true,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "development_015",
+      "split": "development",
+      "source_frame_index": 1440,
+      "possession_state": "unknown",
+      "owner_anchor": null,
+      "owner_description": null,
+      "ball_center": null,
+      "ball_visibility": "absent",
+      "excluded_scene": true,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "development_055",
+      "split": "development",
+      "source_frame_index": 3296,
+      "possession_state": "controlled",
+      "owner_anchor": [
+        452,
+        224
+      ],
+      "owner_description": "blue ballhandler",
+      "ball_center": [
+        474,
+        228
+      ],
+      "ball_visibility": "visible",
+      "excluded_scene": false,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "development_055",
+      "split": "development",
+      "source_frame_index": 3356,
+      "possession_state": "controlled",
+      "owner_anchor": [
+        608,
+        270
+      ],
+      "owner_description": "blue ballhandler",
+      "ball_center": [
+        650,
+        286
+      ],
+      "ball_visibility": "visible",
+      "excluded_scene": false,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "development_055",
+      "split": "development",
+      "source_frame_index": 3416,
+      "possession_state": "controlled",
+      "owner_anchor": [
+        890,
+        288
+      ],
+      "owner_description": "blue layup player",
+      "ball_center": [
+        966,
+        220
+      ],
+      "ball_visibility": "visible",
+      "excluded_scene": false,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "development_055",
+      "split": "development",
+      "source_frame_index": 3476,
+      "possession_state": "unassigned",
+      "owner_anchor": null,
+      "owner_description": null,
+      "ball_center": [
+        864,
+        192
+      ],
+      "ball_visibility": "visible",
+      "excluded_scene": false,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "development_055",
+      "split": "development",
+      "source_frame_index": 3536,
+      "possession_state": "unknown",
+      "owner_anchor": null,
+      "owner_description": null,
+      "ball_center": null,
+      "ball_visibility": "uncertain",
+      "excluded_scene": false,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "development_055",
+      "split": "development",
+      "source_frame_index": 3596,
+      "possession_state": "controlled",
+      "owner_anchor": [
+        972,
+        284
+      ],
+      "owner_description": "white inbounder",
+      "ball_center": [
+        928,
+        224
+      ],
+      "ball_visibility": "visible",
+      "excluded_scene": false,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "development_055",
+      "split": "development",
+      "source_frame_index": 3656,
+      "possession_state": "controlled",
+      "owner_anchor": [
+        390,
+        342
+      ],
+      "owner_description": "blue guard",
+      "ball_center": [
+        404,
+        418
+      ],
+      "ball_visibility": "visible",
+      "excluded_scene": false,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "development_055",
+      "split": "development",
+      "source_frame_index": 3716,
+      "possession_state": "controlled",
+      "owner_anchor": [
+        542,
+        306
+      ],
+      "owner_description": "blue guard",
+      "ball_center": [
+        528,
+        312
+      ],
+      "ball_visibility": "visible",
+      "excluded_scene": false,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "development_055",
+      "split": "development",
+      "source_frame_index": 3776,
+      "possession_state": "unknown",
+      "owner_anchor": null,
+      "owner_description": null,
+      "ball_center": null,
+      "ball_visibility": "uncertain",
+      "excluded_scene": false,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "development_055",
+      "split": "development",
+      "source_frame_index": 3836,
+      "possession_state": "unassigned",
+      "owner_anchor": null,
+      "owner_description": null,
+      "ball_center": [
+        752,
+        80
+      ],
+      "ball_visibility": "visible",
+      "excluded_scene": false,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "development_115",
+      "split": "development",
+      "source_frame_index": 6892,
+      "possession_state": "unknown",
+      "owner_anchor": null,
+      "owner_description": null,
+      "ball_center": null,
+      "ball_visibility": "uncertain",
+      "excluded_scene": false,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "development_115",
+      "split": "development",
+      "source_frame_index": 6952,
+      "possession_state": "controlled",
+      "owner_anchor": [
+        502,
+        360
+      ],
+      "owner_description": "blue 30",
+      "ball_center": [
+        528,
+        360
+      ],
+      "ball_visibility": "visible",
+      "excluded_scene": false,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "development_115",
+      "split": "development",
+      "source_frame_index": 7012,
+      "possession_state": "controlled",
+      "owner_anchor": [
+        332,
+        416
+      ],
+      "owner_description": "blue 30",
+      "ball_center": [
+        344,
+        426
+      ],
+      "ball_visibility": "visible",
+      "excluded_scene": false,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "development_115",
+      "split": "development",
+      "source_frame_index": 7072,
+      "possession_state": "controlled",
+      "owner_anchor": [
+        390,
+        450
+      ],
+      "owner_description": "blue 30",
+      "ball_center": [
+        428,
+        496
+      ],
+      "ball_visibility": "visible",
+      "excluded_scene": false,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "development_115",
+      "split": "development",
+      "source_frame_index": 7132,
+      "possession_state": "controlled",
+      "owner_anchor": [
+        652,
+        484
+      ],
+      "owner_description": "blue 30",
+      "ball_center": null,
+      "ball_visibility": "uncertain",
+      "excluded_scene": false,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "development_115",
+      "split": "development",
+      "source_frame_index": 7192,
+      "possession_state": "controlled",
+      "owner_anchor": [
+        536,
+        328
+      ],
+      "owner_description": "blue 23",
+      "ball_center": null,
+      "ball_visibility": "uncertain",
+      "excluded_scene": false,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "development_115",
+      "split": "development",
+      "source_frame_index": 7252,
+      "possession_state": "controlled",
+      "owner_anchor": [
+        380,
+        172
+      ],
+      "owner_description": "blue left wing",
+      "ball_center": [
+        398,
+        186
+      ],
+      "ball_visibility": "visible",
+      "excluded_scene": false,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "development_115",
+      "split": "development",
+      "source_frame_index": 7312,
+      "possession_state": "controlled",
+      "owner_anchor": [
+        712,
+        252
+      ],
+      "owner_description": "blue attacker",
+      "ball_center": null,
+      "ball_visibility": "uncertain",
+      "excluded_scene": false,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "development_115",
+      "split": "development",
+      "source_frame_index": 7372,
+      "possession_state": "unknown",
+      "owner_anchor": null,
+      "owner_description": null,
+      "ball_center": null,
+      "ball_visibility": "uncertain",
+      "excluded_scene": false,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "development_115",
+      "split": "development",
+      "source_frame_index": 7432,
+      "possession_state": "unknown",
+      "owner_anchor": null,
+      "owner_description": null,
+      "ball_center": null,
+      "ball_visibility": "uncertain",
+      "excluded_scene": false,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "development_205",
+      "split": "development",
+      "source_frame_index": 12288,
+      "possession_state": "controlled",
+      "owner_anchor": [
+        478,
+        184
+      ],
+      "owner_description": "blue yellow shoes",
+      "ball_center": [
+        522,
+        210
+      ],
+      "ball_visibility": "visible",
+      "excluded_scene": false,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "development_205",
+      "split": "development",
+      "source_frame_index": 12348,
+      "possession_state": "controlled",
+      "owner_anchor": [
+        464,
+        172
+      ],
+      "owner_description": "blue yellow shoes",
+      "ball_center": [
+        512,
+        140
+      ],
+      "ball_visibility": "visible",
+      "excluded_scene": false,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "development_205",
+      "split": "development",
+      "source_frame_index": 12408,
+      "possession_state": "controlled",
+      "owner_anchor": [
+        474,
+        194
+      ],
+      "owner_description": "blue yellow shoes",
+      "ball_center": [
+        486,
+        216
+      ],
+      "ball_visibility": "visible",
+      "excluded_scene": false,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "development_205",
+      "split": "development",
+      "source_frame_index": 12468,
+      "possession_state": "controlled",
+      "owner_anchor": [
+        380,
+        218
+      ],
+      "owner_description": "blue yellow shoes",
+      "ball_center": [
+        350,
+        254
+      ],
+      "ball_visibility": "visible",
+      "excluded_scene": false,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "development_205",
+      "split": "development",
+      "source_frame_index": 12528,
+      "possession_state": "controlled",
+      "owner_anchor": [
+        204,
+        212
+      ],
+      "owner_description": "blue yellow shoes",
+      "ball_center": [
+        170,
+        212
+      ],
+      "ball_visibility": "visible",
+      "excluded_scene": false,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "development_205",
+      "split": "development",
+      "source_frame_index": 12588,
+      "possession_state": "controlled",
+      "owner_anchor": [
+        184,
+        258
+      ],
+      "owner_description": "blue yellow shoes",
+      "ball_center": null,
+      "ball_visibility": "uncertain",
+      "excluded_scene": false,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "development_205",
+      "split": "development",
+      "source_frame_index": 12648,
+      "possession_state": "controlled",
+      "owner_anchor": [
+        386,
+        330
+      ],
+      "owner_description": "blue yellow shoes",
+      "ball_center": [
+        410,
+        358
+      ],
+      "ball_visibility": "visible",
+      "excluded_scene": false,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "development_205",
+      "split": "development",
+      "source_frame_index": 12708,
+      "possession_state": "controlled",
+      "owner_anchor": [
+        790,
+        260
+      ],
+      "owner_description": "blue layup",
+      "ball_center": [
+        836,
+        210
+      ],
+      "ball_visibility": "visible",
+      "excluded_scene": false,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "development_205",
+      "split": "development",
+      "source_frame_index": 12768,
+      "possession_state": "unknown",
+      "owner_anchor": null,
+      "owner_description": null,
+      "ball_center": null,
+      "ball_visibility": "uncertain",
+      "excluded_scene": false,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "development_205",
+      "split": "development",
+      "source_frame_index": 12828,
+      "possession_state": "unknown",
+      "owner_anchor": null,
+      "owner_description": null,
+      "ball_center": null,
+      "ball_visibility": "uncertain",
+      "excluded_scene": false,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "development_295",
+      "split": "development",
+      "source_frame_index": 17684,
+      "possession_state": "controlled",
+      "owner_anchor": [
+        1012,
+        376
+      ],
+      "owner_description": "white dribbler",
+      "ball_center": [
+        948,
+        464
+      ],
+      "ball_visibility": "visible",
+      "excluded_scene": false,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "development_295",
+      "split": "development",
+      "source_frame_index": 17744,
+      "possession_state": "controlled",
+      "owner_anchor": [
+        1114,
+        224
+      ],
+      "owner_description": "white guard",
+      "ball_center": [
+        1126,
+        218
+      ],
+      "ball_visibility": "visible",
+      "excluded_scene": false,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "development_295",
+      "split": "development",
+      "source_frame_index": 17804,
+      "possession_state": "controlled",
+      "owner_anchor": [
+        1024,
+        264
+      ],
+      "owner_description": "white guard",
+      "ball_center": null,
+      "ball_visibility": "uncertain",
+      "excluded_scene": false,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "development_295",
+      "split": "development",
+      "source_frame_index": 17864,
+      "possession_state": "controlled",
+      "owner_anchor": [
+        1036,
+        292
+      ],
+      "owner_description": "white guard",
+      "ball_center": [
+        1032,
+        330
+      ],
+      "ball_visibility": "visible",
+      "excluded_scene": false,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "development_295",
+      "split": "development",
+      "source_frame_index": 17924,
+      "possession_state": "controlled",
+      "owner_anchor": [
+        864,
+        284
+      ],
+      "owner_description": "white guard",
+      "ball_center": null,
+      "ball_visibility": "uncertain",
+      "excluded_scene": false,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "development_295",
+      "split": "development",
+      "source_frame_index": 17984,
+      "possession_state": "controlled",
+      "owner_anchor": [
+        596,
+        188
+      ],
+      "owner_description": "white shooter",
+      "ball_center": [
+        606,
+        114
+      ],
+      "ball_visibility": "visible",
+      "excluded_scene": false,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "development_295",
+      "split": "development",
+      "source_frame_index": 18044,
+      "possession_state": "unknown",
+      "owner_anchor": null,
+      "owner_description": null,
+      "ball_center": null,
+      "ball_visibility": "uncertain",
+      "excluded_scene": false,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "development_295",
+      "split": "development",
+      "source_frame_index": 18104,
+      "possession_state": "unassigned",
+      "owner_anchor": null,
+      "owner_description": null,
+      "ball_center": [
+        298,
+        242
+      ],
+      "ball_visibility": "visible",
+      "excluded_scene": false,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "development_295",
+      "split": "development",
+      "source_frame_index": 18164,
+      "possession_state": "controlled",
+      "owner_anchor": [
+        278,
+        222
+      ],
+      "owner_description": "blue inbounder",
+      "ball_center": null,
+      "ball_visibility": "uncertain",
+      "excluded_scene": false,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "development_295",
+      "split": "development",
+      "source_frame_index": 18224,
+      "possession_state": "unassigned",
+      "owner_anchor": null,
+      "owner_description": null,
+      "ball_center": [
+        578,
+        228
+      ],
+      "ball_visibility": "visible",
+      "excluded_scene": false,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "development_445",
+      "split": "development",
+      "source_frame_index": 26672,
+      "possession_state": "controlled",
+      "owner_anchor": [
+        940,
+        236
+      ],
+      "owner_description": "blue 30",
+      "ball_center": [
+        976,
+        254
+      ],
+      "ball_visibility": "visible",
+      "excluded_scene": false,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "development_445",
+      "split": "development",
+      "source_frame_index": 26732,
+      "possession_state": "unassigned",
+      "owner_anchor": null,
+      "owner_description": null,
+      "ball_center": [
+        1020,
+        122
+      ],
+      "ball_visibility": "visible",
+      "excluded_scene": false,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "development_445",
+      "split": "development",
+      "source_frame_index": 26792,
+      "possession_state": "unassigned",
+      "owner_anchor": null,
+      "owner_description": null,
+      "ball_center": [
+        368,
+        188
+      ],
+      "ball_visibility": "visible",
+      "excluded_scene": false,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "development_445",
+      "split": "development",
+      "source_frame_index": 26852,
+      "possession_state": "unknown",
+      "owner_anchor": null,
+      "owner_description": null,
+      "ball_center": null,
+      "ball_visibility": "uncertain",
+      "excluded_scene": false,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "development_445",
+      "split": "development",
+      "source_frame_index": 26912,
+      "possession_state": "controlled",
+      "owner_anchor": [
+        322,
+        286
+      ],
+      "owner_description": "white inbounder",
+      "ball_center": null,
+      "ball_visibility": "uncertain",
+      "excluded_scene": false,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "development_445",
+      "split": "development",
+      "source_frame_index": 26972,
+      "possession_state": "unknown",
+      "owner_anchor": null,
+      "owner_description": null,
+      "ball_center": null,
+      "ball_visibility": "uncertain",
+      "excluded_scene": true,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "development_445",
+      "split": "development",
+      "source_frame_index": 27032,
+      "possession_state": "unknown",
+      "owner_anchor": null,
+      "owner_description": null,
+      "ball_center": null,
+      "ball_visibility": "uncertain",
+      "excluded_scene": true,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "development_445",
+      "split": "development",
+      "source_frame_index": 27092,
+      "possession_state": "controlled",
+      "owner_anchor": [
+        1134,
+        498
+      ],
+      "owner_description": "white guard",
+      "ball_center": null,
+      "ball_visibility": "uncertain",
+      "excluded_scene": false,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "development_445",
+      "split": "development",
+      "source_frame_index": 27152,
+      "possession_state": "controlled",
+      "owner_anchor": [
+        1080,
+        404
+      ],
+      "owner_description": "white baseline driver",
+      "ball_center": [
+        1010,
+        434
+      ],
+      "ball_visibility": "visible",
+      "excluded_scene": false,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "development_445",
+      "split": "development",
+      "source_frame_index": 27212,
+      "possession_state": "unknown",
+      "owner_anchor": null,
+      "owner_description": null,
+      "ball_center": null,
+      "ball_visibility": "uncertain",
+      "excluded_scene": false,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "development_615",
+      "split": "development",
+      "source_frame_index": 36864,
+      "possession_state": "unassigned",
+      "owner_anchor": null,
+      "owner_description": null,
+      "ball_center": [
+        370,
+        398
+      ],
+      "ball_visibility": "visible",
+      "excluded_scene": false,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "development_615",
+      "split": "development",
+      "source_frame_index": 36924,
+      "possession_state": "unassigned",
+      "owner_anchor": null,
+      "owner_description": null,
+      "ball_center": [
+        342,
+        406
+      ],
+      "ball_visibility": "visible",
+      "excluded_scene": false,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "development_615",
+      "split": "development",
+      "source_frame_index": 36984,
+      "possession_state": "unknown",
+      "owner_anchor": null,
+      "owner_description": null,
+      "ball_center": null,
+      "ball_visibility": "uncertain",
+      "excluded_scene": true,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "development_615",
+      "split": "development",
+      "source_frame_index": 37044,
+      "possession_state": "unknown",
+      "owner_anchor": null,
+      "owner_description": null,
+      "ball_center": null,
+      "ball_visibility": "uncertain",
+      "excluded_scene": true,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "development_615",
+      "split": "development",
+      "source_frame_index": 37104,
+      "possession_state": "controlled",
+      "owner_anchor": [
+        426,
+        228
+      ],
+      "owner_description": "white orange shoes",
+      "ball_center": null,
+      "ball_visibility": "uncertain",
+      "excluded_scene": false,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "development_615",
+      "split": "development",
+      "source_frame_index": 37164,
+      "possession_state": "controlled",
+      "owner_anchor": [
+        376,
+        220
+      ],
+      "owner_description": "white orange shoes",
+      "ball_center": null,
+      "ball_visibility": "uncertain",
+      "excluded_scene": false,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "development_615",
+      "split": "development",
+      "source_frame_index": 37224,
+      "possession_state": "controlled",
+      "owner_anchor": [
+        304,
+        230
+      ],
+      "owner_description": "white orange shoes",
+      "ball_center": [
+        330,
+        208
+      ],
+      "ball_visibility": "visible",
+      "excluded_scene": false,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "development_615",
+      "split": "development",
+      "source_frame_index": 37284,
+      "possession_state": "unknown",
+      "owner_anchor": null,
+      "owner_description": null,
+      "ball_center": null,
+      "ball_visibility": "uncertain",
+      "excluded_scene": false,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "development_615",
+      "split": "development",
+      "source_frame_index": 37344,
+      "possession_state": "unassigned",
+      "owner_anchor": null,
+      "owner_description": null,
+      "ball_center": [
+        718,
+        18
+      ],
+      "ball_visibility": "visible",
+      "excluded_scene": false,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "development_615",
+      "split": "development",
+      "source_frame_index": 37404,
+      "possession_state": "unassigned",
+      "owner_anchor": null,
+      "owner_description": null,
+      "ball_center": [
+        864,
+        232
+      ],
+      "ball_visibility": "visible",
+      "excluded_scene": false,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "development_882",
+      "split": "development",
+      "source_frame_index": 52868,
+      "possession_state": "controlled",
+      "owner_anchor": [
+        432,
+        370
+      ],
+      "owner_description": "white 3",
+      "ball_center": null,
+      "ball_visibility": "uncertain",
+      "excluded_scene": false,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "development_882",
+      "split": "development",
+      "source_frame_index": 52928,
+      "possession_state": "controlled",
+      "owner_anchor": [
+        448,
+        360
+      ],
+      "owner_description": "white 3",
+      "ball_center": [
+        444,
+        292
+      ],
+      "ball_visibility": "visible",
+      "excluded_scene": false,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "development_882",
+      "split": "development",
+      "source_frame_index": 52988,
+      "possession_state": "unassigned",
+      "owner_anchor": null,
+      "owner_description": null,
+      "ball_center": [
+        416,
+        224
+      ],
+      "ball_visibility": "visible",
+      "excluded_scene": false,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "development_882",
+      "split": "development",
+      "source_frame_index": 53048,
+      "possession_state": "unassigned",
+      "owner_anchor": null,
+      "owner_description": null,
+      "ball_center": [
+        956,
+        214
+      ],
+      "ball_visibility": "visible",
+      "excluded_scene": false,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "development_882",
+      "split": "development",
+      "source_frame_index": 53108,
+      "possession_state": "unknown",
+      "owner_anchor": null,
+      "owner_description": null,
+      "ball_center": null,
+      "ball_visibility": "uncertain",
+      "excluded_scene": false,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "development_882",
+      "split": "development",
+      "source_frame_index": 53168,
+      "possession_state": "unknown",
+      "owner_anchor": null,
+      "owner_description": null,
+      "ball_center": null,
+      "ball_visibility": "uncertain",
+      "excluded_scene": false,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "development_882",
+      "split": "development",
+      "source_frame_index": 53228,
+      "possession_state": "unknown",
+      "owner_anchor": null,
+      "owner_description": null,
+      "ball_center": null,
+      "ball_visibility": "uncertain",
+      "excluded_scene": false,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "development_882",
+      "split": "development",
+      "source_frame_index": 53288,
+      "possession_state": "controlled",
+      "owner_anchor": [
+        1176,
+        282
+      ],
+      "owner_description": "blue inbounder",
+      "ball_center": null,
+      "ball_visibility": "uncertain",
+      "excluded_scene": false,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "development_882",
+      "split": "development",
+      "source_frame_index": 53348,
+      "possession_state": "unknown",
+      "owner_anchor": null,
+      "owner_description": null,
+      "ball_center": null,
+      "ball_visibility": "uncertain",
+      "excluded_scene": false,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "development_882",
+      "split": "development",
+      "source_frame_index": 53408,
+      "possession_state": "unknown",
+      "owner_anchor": null,
+      "owner_description": null,
+      "ball_center": null,
+      "ball_visibility": "uncertain",
+      "excluded_scene": false,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "regression_085",
+      "split": "regression",
+      "source_frame_index": 5096,
+      "possession_state": "controlled",
+      "owner_anchor": [
+        382,
+        266
+      ],
+      "owner_description": "white driver",
+      "ball_center": [
+        386,
+        204
+      ],
+      "ball_visibility": "visible",
+      "excluded_scene": false,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "regression_085",
+      "split": "regression",
+      "source_frame_index": 5156,
+      "possession_state": "unassigned",
+      "owner_anchor": null,
+      "owner_description": null,
+      "ball_center": [
+        404,
+        184
+      ],
+      "ball_visibility": "visible",
+      "excluded_scene": false,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "regression_085",
+      "split": "regression",
+      "source_frame_index": 5216,
+      "possession_state": "controlled",
+      "owner_anchor": [
+        272,
+        292
+      ],
+      "owner_description": "blue inbounder",
+      "ball_center": [
+        270,
+        284
+      ],
+      "ball_visibility": "visible",
+      "excluded_scene": false,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "regression_085",
+      "split": "regression",
+      "source_frame_index": 5276,
+      "possession_state": "controlled",
+      "owner_anchor": [
+        460,
+        360
+      ],
+      "owner_description": "blue 32",
+      "ball_center": [
+        506,
+        372
+      ],
+      "ball_visibility": "visible",
+      "excluded_scene": false,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "regression_085",
+      "split": "regression",
+      "source_frame_index": 5336,
+      "possession_state": "controlled",
+      "owner_anchor": [
+        156,
+        238
+      ],
+      "owner_description": "blue guard",
+      "ball_center": [
+        148,
+        298
+      ],
+      "ball_visibility": "visible",
+      "excluded_scene": false,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "regression_085",
+      "split": "regression",
+      "source_frame_index": 5396,
+      "possession_state": "controlled",
+      "owner_anchor": [
+        366,
+        288
+      ],
+      "owner_description": "blue guard",
+      "ball_center": [
+        434,
+        272
+      ],
+      "ball_visibility": "visible",
+      "excluded_scene": false,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "regression_085",
+      "split": "regression",
+      "source_frame_index": 5456,
+      "possession_state": "controlled",
+      "owner_anchor": [
+        544,
+        240
+      ],
+      "owner_description": "white guard",
+      "ball_center": [
+        510,
+        262
+      ],
+      "ball_visibility": "visible",
+      "excluded_scene": false,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "regression_085",
+      "split": "regression",
+      "source_frame_index": 5516,
+      "possession_state": "controlled",
+      "owner_anchor": [
+        668,
+        230
+      ],
+      "owner_description": "white guard",
+      "ball_center": [
+        624,
+        228
+      ],
+      "ball_visibility": "visible",
+      "excluded_scene": false,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "regression_085",
+      "split": "regression",
+      "source_frame_index": 5576,
+      "possession_state": "unassigned",
+      "owner_anchor": null,
+      "owner_description": null,
+      "ball_center": [
+        410,
+        194
+      ],
+      "ball_visibility": "visible",
+      "excluded_scene": false,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "regression_085",
+      "split": "regression",
+      "source_frame_index": 5636,
+      "possession_state": "controlled",
+      "owner_anchor": [
+        490,
+        320
+      ],
+      "owner_description": "white 13",
+      "ball_center": [
+        480,
+        320
+      ],
+      "ball_visibility": "visible",
+      "excluded_scene": false,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "regression_355",
+      "split": "regression",
+      "source_frame_index": 21280,
+      "possession_state": "controlled",
+      "owner_anchor": [
+        794,
+        182
+      ],
+      "owner_description": "blue corner",
+      "ball_center": [
+        842,
+        160
+      ],
+      "ball_visibility": "visible",
+      "excluded_scene": false,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "regression_355",
+      "split": "regression",
+      "source_frame_index": 21340,
+      "possession_state": "controlled",
+      "owner_anchor": [
+        346,
+        244
+      ],
+      "owner_description": "blue left wing",
+      "ball_center": [
+        348,
+        230
+      ],
+      "ball_visibility": "visible",
+      "excluded_scene": false,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "regression_355",
+      "split": "regression",
+      "source_frame_index": 21400,
+      "possession_state": "controlled",
+      "owner_anchor": [
+        270,
+        358
+      ],
+      "owner_description": "blue 12",
+      "ball_center": [
+        272,
+        288
+      ],
+      "ball_visibility": "visible",
+      "excluded_scene": false,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "regression_355",
+      "split": "regression",
+      "source_frame_index": 21460,
+      "possession_state": "unassigned",
+      "owner_anchor": null,
+      "owner_description": null,
+      "ball_center": [
+        650,
+        120
+      ],
+      "ball_visibility": "visible",
+      "excluded_scene": false,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "regression_355",
+      "split": "regression",
+      "source_frame_index": 21520,
+      "possession_state": "unknown",
+      "owner_anchor": null,
+      "owner_description": null,
+      "ball_center": null,
+      "ball_visibility": "uncertain",
+      "excluded_scene": false,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "regression_355",
+      "split": "regression",
+      "source_frame_index": 21580,
+      "possession_state": "unknown",
+      "owner_anchor": null,
+      "owner_description": null,
+      "ball_center": null,
+      "ball_visibility": "uncertain",
+      "excluded_scene": false,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "regression_355",
+      "split": "regression",
+      "source_frame_index": 21640,
+      "possession_state": "unknown",
+      "owner_anchor": null,
+      "owner_description": null,
+      "ball_center": null,
+      "ball_visibility": "uncertain",
+      "excluded_scene": false,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "regression_355",
+      "split": "regression",
+      "source_frame_index": 21700,
+      "possession_state": "unknown",
+      "owner_anchor": null,
+      "owner_description": null,
+      "ball_center": null,
+      "ball_visibility": "uncertain",
+      "excluded_scene": false,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "regression_355",
+      "split": "regression",
+      "source_frame_index": 21760,
+      "possession_state": "unassigned",
+      "owner_anchor": null,
+      "owner_description": null,
+      "ball_center": [
+        870,
+        84
+      ],
+      "ball_visibility": "visible",
+      "excluded_scene": false,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "regression_355",
+      "split": "regression",
+      "source_frame_index": 21820,
+      "possession_state": "controlled",
+      "owner_anchor": [
+        758,
+        196
+      ],
+      "owner_description": "white 8",
+      "ball_center": [
+        738,
+        224
+      ],
+      "ball_visibility": "visible",
+      "excluded_scene": false,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "regression_535",
+      "split": "regression",
+      "source_frame_index": 32068,
+      "possession_state": "controlled",
+      "owner_anchor": [
+        414,
+        486
+      ],
+      "owner_description": "white 4",
+      "ball_center": [
+        446,
+        460
+      ],
+      "ball_visibility": "visible",
+      "excluded_scene": false,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "regression_535",
+      "split": "regression",
+      "source_frame_index": 32128,
+      "possession_state": "controlled",
+      "owner_anchor": [
+        600,
+        478
+      ],
+      "owner_description": "white 4",
+      "ball_center": [
+        628,
+        528
+      ],
+      "ball_visibility": "visible",
+      "excluded_scene": false,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "regression_535",
+      "split": "regression",
+      "source_frame_index": 32188,
+      "possession_state": "controlled",
+      "owner_anchor": [
+        928,
+        446
+      ],
+      "owner_description": "white 4",
+      "ball_center": [
+        958,
+        444
+      ],
+      "ball_visibility": "visible",
+      "excluded_scene": false,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "regression_535",
+      "split": "regression",
+      "source_frame_index": 32248,
+      "possession_state": "unassigned",
+      "owner_anchor": null,
+      "owner_description": null,
+      "ball_center": [
+        686,
+        348
+      ],
+      "ball_visibility": "visible",
+      "excluded_scene": false,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "regression_535",
+      "split": "regression",
+      "source_frame_index": 32308,
+      "possession_state": "controlled",
+      "owner_anchor": [
+        548,
+        442
+      ],
+      "owner_description": "white orange shoes",
+      "ball_center": [
+        528,
+        364
+      ],
+      "ball_visibility": "visible",
+      "excluded_scene": false,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "regression_535",
+      "split": "regression",
+      "source_frame_index": 32368,
+      "possession_state": "controlled",
+      "owner_anchor": [
+        502,
+        436
+      ],
+      "owner_description": "white orange shoes",
+      "ball_center": null,
+      "ball_visibility": "uncertain",
+      "excluded_scene": false,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "regression_535",
+      "split": "regression",
+      "source_frame_index": 32428,
+      "possession_state": "controlled",
+      "owner_anchor": [
+        136,
+        454
+      ],
+      "owner_description": "white 4",
+      "ball_center": [
+        194,
+        488
+      ],
+      "ball_visibility": "visible",
+      "excluded_scene": false,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "regression_535",
+      "split": "regression",
+      "source_frame_index": 32488,
+      "possession_state": "controlled",
+      "owner_anchor": [
+        304,
+        426
+      ],
+      "owner_description": "white 4",
+      "ball_center": null,
+      "ball_visibility": "uncertain",
+      "excluded_scene": false,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "regression_535",
+      "split": "regression",
+      "source_frame_index": 32548,
+      "possession_state": "controlled",
+      "owner_anchor": [
+        472,
+        370
+      ],
+      "owner_description": "white 4",
+      "ball_center": null,
+      "ball_visibility": "uncertain",
+      "excluded_scene": false,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "regression_535",
+      "split": "regression",
+      "source_frame_index": 32608,
+      "possession_state": "controlled",
+      "owner_anchor": [
+        764,
+        220
+      ],
+      "owner_description": "white 4",
+      "ball_center": [
+        816,
+        148
+      ],
+      "ball_visibility": "visible",
+      "excluded_scene": false,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "regression_745",
+      "split": "regression",
+      "source_frame_index": 44656,
+      "possession_state": "unassigned",
+      "owner_anchor": null,
+      "owner_description": null,
+      "ball_center": [
+        956,
+        204
+      ],
+      "ball_visibility": "visible",
+      "excluded_scene": false,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "regression_745",
+      "split": "regression",
+      "source_frame_index": 44716,
+      "possession_state": "unassigned",
+      "owner_anchor": null,
+      "owner_description": null,
+      "ball_center": [
+        954,
+        228
+      ],
+      "ball_visibility": "visible",
+      "excluded_scene": false,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "regression_745",
+      "split": "regression",
+      "source_frame_index": 44776,
+      "possession_state": "controlled",
+      "owner_anchor": [
+        1054,
+        284
+      ],
+      "owner_description": "blue inbounder",
+      "ball_center": [
+        1024,
+        254
+      ],
+      "ball_visibility": "visible",
+      "excluded_scene": false,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "regression_745",
+      "split": "regression",
+      "source_frame_index": 44836,
+      "possession_state": "unknown",
+      "owner_anchor": null,
+      "owner_description": null,
+      "ball_center": null,
+      "ball_visibility": "uncertain",
+      "excluded_scene": true,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "regression_745",
+      "split": "regression",
+      "source_frame_index": 44896,
+      "possession_state": "unknown",
+      "owner_anchor": null,
+      "owner_description": null,
+      "ball_center": null,
+      "ball_visibility": "uncertain",
+      "excluded_scene": true,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "regression_745",
+      "split": "regression",
+      "source_frame_index": 44956,
+      "possession_state": "unknown",
+      "owner_anchor": null,
+      "owner_description": null,
+      "ball_center": null,
+      "ball_visibility": "uncertain",
+      "excluded_scene": true,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "regression_745",
+      "split": "regression",
+      "source_frame_index": 45016,
+      "possession_state": "controlled",
+      "owner_anchor": [
+        426,
+        488
+      ],
+      "owner_description": "blue 2",
+      "ball_center": null,
+      "ball_visibility": "uncertain",
+      "excluded_scene": false,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "regression_745",
+      "split": "regression",
+      "source_frame_index": 45076,
+      "possession_state": "controlled",
+      "owner_anchor": [
+        1018,
+        218
+      ],
+      "owner_description": "blue guard",
+      "ball_center": [
+        1034,
+        224
+      ],
+      "ball_visibility": "visible",
+      "excluded_scene": false,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "regression_745",
+      "split": "regression",
+      "source_frame_index": 45136,
+      "possession_state": "controlled",
+      "owner_anchor": [
+        1122,
+        254
+      ],
+      "owner_description": "blue guard",
+      "ball_center": null,
+      "ball_visibility": "uncertain",
+      "excluded_scene": false,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "regression_745",
+      "split": "regression",
+      "source_frame_index": 45196,
+      "possession_state": "controlled",
+      "owner_anchor": [
+        1088,
+        210
+      ],
+      "owner_description": "blue guard",
+      "ball_center": [
+        1076,
+        208
+      ],
+      "ball_visibility": "visible",
+      "excluded_scene": false,
+      "note": "Sparse raw-source visual review; unknown marks ambiguous evidence, not a verified loose ball."
+    },
+    {
+      "clip": "development_882",
+      "split": "development",
+      "source_frame_index": 53148,
+      "possession_state": "unassigned",
+      "owner_anchor": null,
+      "owner_description": null,
+      "ball_center": [
+        1024,
+        79
+      ],
+      "ball_visibility": "visible",
+      "excluded_scene": false,
+      "note": "Previously verified head-selection failure; true ball above hoop. Deliberately targeted additional frame."
+    }
+  ],
+  "limits": [
+    "One source game, previously inspected footage; not an independent test set.",
+    "120 systematically spaced frames plus one targeted failure; not dense interval ground truth.",
+    "Owner anchors identify a person spatially within a frame, not their real-world name or a cross-cut identity.",
+    "Ball visibility uncertain frames are excluded from ball precision/recall and their count must be reported.",
+    "Sparse samples cannot establish false switches per minute or validate all intervening possession intervals."
+  ]
+}
